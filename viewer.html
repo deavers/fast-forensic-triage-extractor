@@ -583,7 +583,7 @@ const NAV = [
   ]},
 ];
 
-/* ─── ПОДГОНКА ПУТЕЙ ДАННЫХ ПОД СТРУКТУРУ C++ EXPORTER ─── */
+/* ─── MAP DATA PATHS TO THE C++ EXPORTER STRUCTURE ─── */
 function getSectionData(id) {
   if (!G || !G.artifacts) return [];
   const arts = G.artifacts || {};
@@ -645,7 +645,7 @@ document.getElementById('fileInput').addEventListener('change', e => {
     }
   };
   reader.readAsText(file);
-  e.target.value = ''; // Сброс инпута для бесконечной повторной загрузки
+  e.target.value = ''; // Reset the input so the same file can be loaded again
 });
 
 /* ═══════════════════════════ INIT VIEWER ═══════════════════════════ */
